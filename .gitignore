@@ -1,5 +1,5 @@
 /data/
-/outputs/
+/results/
 /lightglue/weights/
 *-checkpoint.ipynb
 *.pth

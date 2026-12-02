@@ -1,6 +1,8 @@
 from .aliked import ALIKED  # noqa
+from .depth_controller import DepthController  # noqa
 from .disk import DISK  # noqa
 from .dog_hardnet import DoGHardNet  # noqa
+from .foresight import ForesightLightGlue  # noqa
 from .lightglue import LightGlue  # noqa
 from .sift import SIFT  # noqa
 from .superpoint import SuperPoint  # noqa
